@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="signin page with java script">
+    <title>Sign In — WanderLust</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="auth-wrapper">
+    <div class="auth-card">
+
+      <!-- Brand -->
+      <div class="brand">
+        <div class="brand-icon">🌍</div>
+        <h1>Welcome Back</h1>
+        <p>Sign in to continue your journey</p>
+      </div>
+
+      <!-- General error (unregistered email etc.) -->
+      <div class="error-msg" id="err-general" style="margin-bottom:1rem; font-size:0.85rem;">⚠ </div>
+
+      <!-- Signin Form -->
+      <form id="signinForm" novalidate>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="example@mail.com" autocomplete="email"/>
+          <span class="error-msg" id="err-email">⚠ </span>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="password" placeholder="Your password" autocomplete="current-password"/>
+            <button type="button" class="toggle-pw" data-target="password" aria-label="Toggle password">👁️</button>
+          </div>
+          <span class="error-msg" id="err-password">⚠ </span>
+        </div>
+
+        <button type="submit" class="btn-primary">Sign In →</button>
+      </form>
+
+      <div class="divider">or</div>
+
+      <p class="auth-link">
+        Don't have an account? <a href="SignUp.html">Sign Up</a>
+      </p>
+
+    </div>
+  </div>
+    
+<script src="script.js"></script>
+    
+</body>
+</html>

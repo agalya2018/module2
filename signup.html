@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Signup Page with java script">
+  <title>Sign Up — WanderLust</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+
+      <!-- Brand -->
+      <div class="brand">
+        <div class="brand-icon">🌍</div>
+        <h1>WanderLust</h1>
+        <p>Create your account and start exploring</p>
+      </div>
+
+      <!-- Signup Form -->
+      <form id="signupForm" novalidate>
+
+        <!-- Full Name -->
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="John Doe" autocomplete="name"/>
+          <span class="error-msg" id="err-fullName">⚠ </span>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="example@mail.com" autocomplete="email"/>
+          <span class="error-msg" id="err-email">⚠ </span>
+        </div>
+
+        <!-- Phone -->
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="10-digit mobile number" maxlength="10"/>
+          <span class="error-msg" id="err-phone">⚠ </span>
+        </div>
+
+        <!-- City -->
+        <div class="form-group">
+          <label for="city">Location / City</label>
+          <input type="text" id="city" placeholder="Chennai"/>
+          <span class="error-msg" id="err-city">⚠ </span>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="password" placeholder="Min 8 chars, letters & numbers" autocomplete="new-password"/>
+            <button type="button" class="toggle-pw" data-target="password" aria-label="Toggle password">👁️</button>
+          </div>
+          <span class="error-msg" id="err-password">⚠ </span>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <div class="input-wrap">
+            <input type="password" id="confirmPassword" placeholder="Re-enter your password" autocomplete="new-password"/>
+            <button type="button" class="toggle-pw" data-target="confirmPassword" aria-label="Toggle confirm password">👁️</button>
+          </div>
+          <span class="error-msg" id="err-confirmPassword">⚠ </span>
+        </div>
+
+        <button type="submit" class="btn-primary">Create Account →</button>
+      </form>
+
+      <div class="divider">or</div>
+
+      <p class="auth-link">
+        Already have an account? <a href="SignIn.html">Sign In</a>
+      </p>
+
+    </div>
+  </div>
+
+  <!-- Success Overlay -->
+  <div class="success-overlay" id="successOverlay">
+    <div class="success-box">
+      <div class="check">✅</div>
+      <h2>Account Created!</h2>
+      <p>Redirecting you to Sign In…</p>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+
+
+  </body>
+</html>

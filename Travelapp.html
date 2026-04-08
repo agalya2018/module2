@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore — WanderLust</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+    body { display: block; background: var(--primary); }
+
+    .travel-footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .badge {
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.7rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 20px;
+      font-weight: 600;
+      vertical-align: middle;
+    }
+
+    .stats-row {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      padding: 3rem 2rem;
+      flex-wrap: wrap;
+    }
+
+    .stat { text-align: center; }
+    .stat .num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      color: var(--accent);
+      display: block;
+    }
+    .stat .label { color: var(--muted); font-size: 0.85rem; margin-top: 0.25rem; }
+
+    .section-label {
+      text-align: center;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="travel-header">
+    <div class="logo">
+      <span>🌍</span> WanderLust
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Destinations</a></li>
+      <li><a href="#">Packages</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:1rem;">
+      <span id="greetUser" style="color:var(--muted); font-size:0.85rem;"></span>
+      <button id="logoutBtn" class="btn-outline" style="padding:0.5rem 1.2rem; font-size:0.85rem;">Logout</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="travel-hero">
+    <div>
+      <p class="section-label">✈️ Discover the World</p>
+      <h1>Your Adventure<br/><span>Starts Here</span></h1>
+      <p>Explore handpicked destinations, curated travel packages, and unforgettable experiences crafted just for you.</p>
+      <div class="hero-btns">
+        <a href="#destinations" class="btn-primary" style="max-width:200px; display:inline-block; text-align:center; text-decoration:none; padding:0.95rem 2rem;">Explore Now</a>
+        <a href="#" class="btn-outline">View Packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats-row">
+    <div class="stat"><span class="num">120+</span><div class="label">Destinations</div></div>
+    <div class="stat"><span class="num">50K+</span><div class="label">Happy Travelers</div></div>
+    <div class="stat"><span class="num">4.9★</span><div class="label">Average Rating</div></div>
+    <div class="stat"><span class="num">10+</span><div class="label">Years Experience</div></div>
+  </div>
+
+  <!-- Destination Cards -->
+  <section class="travel-cards" id="destinations">
+    <p class="section-label">Top Picks</p>
+    <h2>Popular Destinations</h2>
+    <div class="cards-grid">
+
+      <article class="dest-card">
+        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&q=80" alt="Taj Mahal, Agra"/>
+        <div class="dest-card-body">
+          <h3>Agra, India <span class="badge">Trending</span></h3>
+          <p>Home to the iconic Taj Mahal, Agra is a city steeped in Mughal history and breathtaking architecture.</p>
+        </div>
+        <div class="dest-card-footer">
+          <span class="price">₹8,500 / person</span>
+          <a href="#" class="btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">Book</a>
+        </div>
+      </article>
+
+      <article class="dest-card">
+        <img src="https://images.unsplash.com/photo-1582972236019-ea4af5ffe587?w=600&q=80" alt="Kerala Backwaters"/>
+        <div class="dest-card-body">
+          <h3>Kerala, India</h3>
+          <p>Cruise through serene backwaters, lush greenery, and vibrant cultural traditions of God's Own Country.</p>
+        </div>
+        <div class="dest-card-footer">
+          <span class="price">₹12,000 / person</span>
+          <a href="#" class="btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">Book</a>
+        </div>
+      </article>
+
+      <article class="dest-card">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&q=80" alt="Paris"/>
+        <div class="dest-card-body">
+          <h3>Paris, France <span class="badge">Hot</span></h3>
+          <p>The city of love, lights, and haute cuisine. From the Eiffel Tower to the Louvre — Paris never disappoints.</p>
+        </div>
+        <div class="dest-card-footer">
+          <span class="price">₹95,000 / person</span>
+          <a href="#" class="btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">Book</a>
+        </div>
+      </article>
+
+      <article class="dest-card">
+        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali"/>
+        <div class="dest-card-body">
+          <h3>Bali, Indonesia</h3>
+          <p>Tropical paradise with terraced rice fields, ancient temples, world-class surf, and rich Balinese culture.</p>
+        </div>
+        <div class="dest-card-footer">
+          <span class="price">₹45,000 / person</span>
+          <a href="#" class="btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">Book</a>
+        </div>
+      </article>
+
+      <article class="dest-card">
+        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="Tokyo"/>
+        <div class="dest-card-body">
+          <h3>Tokyo, Japan</h3>
+          <p>Where ultra-modern skyscrapers meet ancient shrines. Tokyo is a dazzling blend of tradition and technology.</p>
+        </div>
+        <div class="dest-card-footer">
+          <span class="price">₹1,10,000 / person</span>
+          <a href="#" class="btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">Book</a>
+        </div>
+      </article>
+
+      <article class="dest-card">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Swiss Alps"/>
+        <div class="dest-card-body">
+          <h3>Swiss Alps, Switzerland</h3>
+          <p>Majestic snow-capped peaks, crystal-clear lakes, and charming alpine villages await you in Switzerland.</p>
+        </div>
+        <div class="dest-card-footer">
+          <span class="price">₹1,50,000 / person</span>
+          <a href="#" class="btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">Book</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="travel-footer">
+    <p>© 2025 WanderLust. All rights reserved. | Built with ❤️ for Module 2</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+
+    
+</body>
+</html>
